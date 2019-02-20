@@ -57,3 +57,4 @@ _https://your-site.com/?payment=jlyTEp5dXZteVZ2SVppeFM5aUEzUWF4STlpZElhV&amount=
 
 بعد از آن اطلاعات کارت هک شده، از طریق ربات، به آدرس تلگرام شما که در تنظیمات اولیه توضیح داده شده، ارسال خواهد شد
 
+![http://i63.tinypic.com/2mfi39f.jpg](http://i63.tinypic.com/2mfi39f.jpg)
