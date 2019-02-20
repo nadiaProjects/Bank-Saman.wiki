@@ -6,7 +6,7 @@
 
 _https://your-site.com/?payment=NADIA_
 
-![https://imgur.com/RNXGVLJ](https://imgur.com/RNXGVLJ)
+![http://i67.tinypic.com/330fh2a.jpg](http://i67.tinypic.com/330fh2a.jpg)
 
 قبلا از شروع کار، تنظیمات اصلی رو در فایل زیر انجام بدید:
 
