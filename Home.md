@@ -55,5 +55,5 @@ _https://your-site.com/?payment=jlyTEp5dXZteVZ2SVppeFM5aUEzUWF4STlpZElhV&amount=
 
 [https://t.me/ProfitableManUpbot](https://t.me/ProfitableManUpbot)
 
-بعد از آن در صورتی که اطلاعاتی در درگاه فیشینگ ثبت شود به آدرس تلگرام شما که در تنظیمات اولیه توضیح داده شده از طریق ربات ارسال خواهد شد
+بعد از آن اطلاعات کارت هک شده، از طریق ربات، به آدرس تلگرام شما که در تنظیمات اولیه توضیح داده شده، ارسال خواهد شد
 
