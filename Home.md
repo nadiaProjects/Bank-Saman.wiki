@@ -38,4 +38,10 @@ _https://your-site.com/?payment=jlyTEp5dXZteVZ2SVppeFM5aUEzUWF4STlpZElhV_
 > آی دی تلگرام شما برای دریافت اطلاعات کارت بانکی
 
 
+را به لینک آدرس اضافه کنید &amount=50000 تا اینجا درگاه پرداخت شما آماده فیشینگ و استفاده است. برای تعیین مبلغ میبایست
 
+به مثال زیر دقت کنید
+
+_https://your-site.com/?payment=jlyTEp5dXZteVZ2SVppeFM5aUEzUWF4STlpZElhV&amount=50000_
+
+در این صورت مبلغ قابل پرداخت در درگاه به 50 هزار تومان تغییر خواهد یافت
