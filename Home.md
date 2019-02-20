@@ -8,7 +8,9 @@ _https://your-site.com/?payment=NADIA_
 
 ![http://i67.tinypic.com/330fh2a.jpg](http://i67.tinypic.com/330fh2a.jpg)
 
-:در آدرس وارد شده می توانید هر عبارت دیگری وارد کنید NADIA به جای عبارت. به مثال زیر دقت کنید
+:در آدرس وارد شده می توانید هر عبارت دیگری وارد کنید NADIA به جای عبارت
+
+به مثال زیر دقت کنید
 
 _https://your-site.com/?payment=jlyTEp5dXZteVZ2SVppeFM5aUEzUWF4STlpZElhV_
 
