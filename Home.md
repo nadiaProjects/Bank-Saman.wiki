@@ -6,7 +6,7 @@
 
 _https://your-site.com/?payment=NADIA_
 
-![](https://imgur.com/a/UfepcRp)
+![](https://imgur.com/RNXGVLJ)
 
 قبلا از شروع کار، تنظیمات اصلی رو در فایل زیر انجام بدید:
 
