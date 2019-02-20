@@ -9,6 +9,7 @@ _https://your-site.com/?payment=NADIA_
 ![http://i67.tinypic.com/330fh2a.jpg](http://i67.tinypic.com/330fh2a.jpg)
 
 در آدرس وارد شده می توانید هر عبارت دیگری وارد کنید NADIA به جای عبارت
+
 قبلا از شروع کار، تنظیمات اصلی رو در فایل زیر انجام بدید:
 
 ### index.php
