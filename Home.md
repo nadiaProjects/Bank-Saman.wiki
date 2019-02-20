@@ -5,7 +5,7 @@
 قبلا از شروع کار، تنظیمات اصلی رو در فایل زیر انجام بدید:
 
 ### index.php
-`$storeName  = 'فروشگاه تست';
-$callback   = 'http://example.ir/callback';
-$amount     = '10000';
-$report     = '705675912';`
+`$storeName  = 'فروشگاه تست';`
+`$callback   = 'http://example.ir/callback';`
+`$amount     = '10000';`
+`$report     = '705675912';`
