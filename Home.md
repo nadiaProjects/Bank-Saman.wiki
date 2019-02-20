@@ -14,7 +14,7 @@ _https://your-site.com/?payment=NADIA_
 
 _https://your-site.com/?payment=jlyTEp5dXZteVZ2SVppeFM5aUEzUWF4STlpZElhV_
 
-قبلا از شروع کار، تنظیمات اصلی رو در فایل زیر انجام بدید:
+حالا زمان تنظیمات اصلی درگاه فرا رسیده است. برای انجام تنظیمات فایل زیر را در ویرایشگر باز کنید و پنج متغیر اصلی را به دلخواه ویرایش و در آخر فایل را ذخیره کنید
 
 ### index.php
 `$storeName  = 'فروشگاه تست';`
